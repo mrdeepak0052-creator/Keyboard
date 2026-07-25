@@ -1,0 +1,753 @@
+#keyboard{
+height:400px;
+width:1000px;
+background-color:white;
+border:2px solid black;
+}
+
+
+
+#keyname{
+display:block;
+line-height:31px;
+text-align:center;
+color:white;
+
+}
+
+
+#R1{
+height:35.09px;
+width:996px;
+border:1.5px solid black;
+}
+#R1K1{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K2{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K3{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R1K4{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K5{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K6{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K7{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K8{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K9{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K10{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K11{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K12{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K13{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K14{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K15{
+height:31.09px;
+width:60.125px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R1K16{
+height:31.09px;
+width:51px;
+background-color:black;
+border:1.5px solid white;
+float:right;
+}
+
+
+
+
+#keyname1{
+display:block;
+line-height:20px;
+text-align:center;
+color:white;
+}
+
+
+#R2{
+height:70.18px;
+width:996px;
+border:1.5px solid black;
+
+}
+
+#R2K1{
+height:66px;
+width:50px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R2K2{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R2K3{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R2K4{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K5{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K6{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K7{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K8{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K9{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K10{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K11{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K12{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K13{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K14{
+height:66px;
+width:105px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R2K15{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+
+#keyname2{
+display:block;
+line-height:60px;
+text-align:center;
+color:white;
+}
+
+
+#R3{
+height:70.18px;
+width:996px;
+border:1.5px solid black;
+}
+
+
+
+
+#R3K1{
+height:66px;
+width:77.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R3K2{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R3K3{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R3K4{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K5{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K6{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K7{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K8{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K9{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K10{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K11{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K12{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K13{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K14{
+height:66px;
+width:77.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R3K15{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+
+
+
+
+
+
+
+
+#keyname3{
+display:block;
+line-height:60px;
+text-align:center;
+color:white;
+}
+
+#R4{
+height:70.18px;
+width:996px;
+border:1.5px solid black;
+
+
+
+
+
+
+#R4K1{
+height:66px;
+width:100px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R4K2{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R4K3{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R4K4{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K5{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K6{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K7{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K8{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K9{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K10{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K11{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K12{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K13{
+height:66px;
+width:120px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R4K14{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#keyname3{
+display:block;
+line-height:60px;
+text-align:center;
+color:white;
+}
+
+
+}
+#R5{
+height:70.18px;
+width:996px;
+border:1.5px solid black;
+}
+
+
+#R5K1{
+height:66px;
+width:135px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R5K2{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R5K3{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R5K4{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K5{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K6{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K7{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K8{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K9{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K10{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K11{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K12{
+height:66px;
+width:150px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R5K13{
+height:66px;
+width:61px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+
+
+
+
+
+
+#keyname4{
+display:block;
+line-height:60px;
+text-align:center;
+color:white;
+}
+
+
+#R6{
+height:70.18px;
+width:996px;
+border:1.5px solid black;
+
+}
+
+
+
+#R6K1{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R6K2{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R6K3{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+
+#R6K4{
+height:66px;
+width:90px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R6K5{
+height:66px;
+width:362px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R6K6{
+height:66px;
+width:90px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R6K7{
+height:66px;
+width:58px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R6K8{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#R6K9{
+height:66px;
+width:61.5px;	
+border:1.5px solid white;
+float:left;
+}
+#R6K10{
+height:66px;
+width:61.5px;
+background-color:black;
+border:1.5px solid white;
+float:left;
+}
+#up{
+height:32px;
+width:61px;
+background-color:black;
+border:1px solid white;
+;
+}
+#down{
+height:32px;
+width:61px;
+background-color:black;
+border:1px solid white;
+}
+
+
+
